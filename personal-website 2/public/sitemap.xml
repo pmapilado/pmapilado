@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://pmapilado.github.io/</loc></url>
+  <url><loc>https://pmapilado.github.io/about</loc></url>
+  <url><loc>https://pmapilado.github.io/work</loc></url>
+  <url><loc>https://pmapilado.github.io/resume</loc></url>
+  <url><loc>https://pmapilado.github.io/for-fun</loc></url>
+  <url><loc>https://pmapilado.github.io/notes</loc></url>
+  <url><loc>https://pmapilado.github.io/contact</loc></url>
+
+  <!-- Case studies (from src/data/work.js) -->
+  <url><loc>https://pmapilado.github.io/work/state-university-system-navigation</loc></url>
+  <url><loc>https://pmapilado.github.io/work/regional-health-network-content-audit</loc></url>
+  <url><loc>https://pmapilado.github.io/work/state-benefits-portal-ia</loc></url>
+
+  <!-- Notes / blog posts (from src/data/notes.js) -->
+  <url><loc>https://pmapilado.github.io/notes/content-audits-are-not-busywork</loc></url>
+  <url><loc>https://pmapilado.github.io/notes/slow-travel-notes-from-a-long-weekend</loc></url>
+  <url><loc>https://pmapilado.github.io/notes/sourdough-discard-is-not-a-problem-to-solve</loc></url>
+</urlset>

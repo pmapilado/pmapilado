@@ -1,0 +1,91 @@
+/* ---------------------------------------------------------------------------
+   DESIGN TOKENS
+   Single source of truth for color, type, spacing, radius, shadow, and
+   motion. Component CSS Modules should reference these variables rather
+   than hardcoding raw values.
+--------------------------------------------------------------------------- */
+
+:root {
+  /* ---- Color: base ---- */
+  --color-bg: #f7f3ec; /* warm cream page background */
+  --color-surface: #ffffff; /* card / surface background */
+  --color-surface-alt: #fbf8f2; /* secondary surface, slightly warmer */
+  --color-ink: #221f1b; /* primary text */
+  --color-ink-muted: #5c5650; /* secondary text */
+  --color-border: #e4ddd1; /* hairline borders */
+
+  /* ---- Color: professional accent (clay/terracotta) ---- */
+  --color-accent: #c1613d;
+  --color-accent-hover: #a34e2f;
+  --color-accent-tint: #f1e2da; /* light tint for backgrounds/badges */
+
+  /* ---- Color: personal / creative accents ---- */
+  --color-personal: #7a8b6f; /* sage/olive, Beyond Work + For Fun */
+  --color-personal-hover: #63755a;
+  --color-personal-tint: #e7ebe2;
+  --color-personal-2: #6e88a0; /* dusty blue, secondary For Fun accent */
+  --color-personal-2-tint: #e3e9ee;
+
+  /* ---- Focus ring ---- */
+  --color-focus-ring: #c1613d;
+
+  /* ---- Typography ---- */
+  --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  --fs-display: clamp(2.75rem, 2rem + 3.5vw, 5rem);
+  --fs-h1: clamp(2.25rem, 1.75rem + 2.2vw, 3.5rem);
+  --fs-h2: clamp(1.75rem, 1.4rem + 1.4vw, 2.5rem);
+  --fs-h3: clamp(1.25rem, 1.1rem + 0.6vw, 1.75rem);
+  --fs-body-lg: clamp(1.125rem, 1.05rem + 0.2vw, 1.375rem);
+  --fs-body: 1rem;
+  --fs-small: 0.875rem;
+  --fs-caption: 0.75rem;
+
+  --lh-tight: 1.15;
+  --lh-snug: 1.35;
+  --lh-normal: 1.6;
+
+  /* ---- Spacing scale (4px base) ---- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 96px;
+  --space-10: 128px;
+  --space-11: 160px;
+  --space-12: 192px;
+
+  /* ---- Radius ---- */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  /* ---- Shadow (warm-toned, never pure black) ---- */
+  --shadow-sm: 0 2px 8px -2px rgba(34, 31, 27, 0.1);
+  --shadow-md: 0 8px 24px -8px rgba(34, 31, 27, 0.12);
+  --shadow-lg: 0 16px 40px -12px rgba(34, 31, 27, 0.18);
+
+  /* ---- Motion ---- */
+  --transition-fast: 150ms ease-out;
+  --transition-base: 250ms ease-out;
+
+  /* ---- Layout ---- */
+  --max-width: 1160px;
+  --max-width-narrow: 760px;
+}
+
+/* Respect the user's motion preference. Components should wrap animation
+   declarations so they only apply when motion is allowed, and provide a
+   reduced fallback here as a global safety net. */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --transition-fast: 0ms;
+    --transition-base: 0ms;
+  }
+}

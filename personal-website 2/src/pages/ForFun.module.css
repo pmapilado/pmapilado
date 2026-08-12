@@ -1,0 +1,35 @@
+.header {
+  padding-block: var(--space-9) var(--space-6);
+}
+
+.category {
+  padding-block: var(--space-7);
+}
+
+.categoryAlt {
+  background-color: var(--color-personal-tint);
+}
+
+.categoryHeader {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-4);
+  margin-bottom: var(--space-6);
+  max-width: var(--max-width-narrow);
+}
+
+.icon {
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.categoryTitle {
+  font-size: var(--fs-h2);
+  color: var(--color-ink);
+}
+
+.categoryDescription {
+  margin-top: var(--space-2);
+  color: var(--color-ink-muted);
+  line-height: var(--lh-normal);
+}

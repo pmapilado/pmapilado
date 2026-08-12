@@ -1,0 +1,146 @@
+.hero {
+  padding-top: var(--space-9);
+  padding-bottom: var(--space-8);
+  max-width: var(--max-width-narrow);
+}
+
+.heroEyebrow {
+  font-size: var(--fs-small);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+  margin-bottom: var(--space-4);
+}
+
+.heroTitle {
+  font-size: var(--fs-display);
+  line-height: var(--lh-tight);
+}
+
+.heroSubtext {
+  margin-top: var(--space-5);
+  font-size: var(--fs-body-lg);
+  color: var(--color-ink-muted);
+  line-height: var(--lh-snug);
+}
+
+.heroActions {
+  display: flex;
+  gap: var(--space-4);
+  margin-top: var(--space-6);
+  flex-wrap: wrap;
+}
+
+.section {
+  padding-block: var(--space-8);
+}
+
+.whatIDoGrid {
+  display: grid;
+  gap: var(--space-6);
+  grid-template-columns: 1fr;
+}
+
+.whatIDoTitle {
+  font-size: var(--fs-h3);
+  margin-bottom: var(--space-2);
+}
+
+.whatIDoDescription {
+  color: var(--color-ink-muted);
+  line-height: var(--lh-normal);
+}
+
+.projectGrid {
+  display: grid;
+  gap: var(--space-5);
+  grid-template-columns: 1fr;
+}
+
+.sectionCta {
+  margin-top: var(--space-6);
+}
+
+/* Beyond Work — visually distinct, warmer palette */
+.beyondWork {
+  background-color: var(--color-personal-tint);
+  padding-block: var(--space-9);
+  margin-block: var(--space-3);
+}
+
+.interestGrid {
+  display: grid;
+  gap: var(--space-5);
+  grid-template-columns: 1fr;
+}
+
+.currentlyList {
+  display: grid;
+  gap: var(--space-5);
+  grid-template-columns: 1fr;
+  list-style: none;
+}
+
+.currentlyItem {
+  padding: var(--space-5);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.currentlyValue {
+  font-family: var(--font-display);
+  font-size: var(--fs-h3);
+  margin-top: var(--space-3);
+}
+
+.currentlyNote {
+  margin-top: var(--space-2);
+  color: var(--color-ink-muted);
+  font-size: var(--fs-small);
+}
+
+.closingCta {
+  text-align: center;
+  padding-block: var(--space-9);
+  max-width: var(--max-width-narrow);
+  margin-inline: auto;
+}
+
+.closingSubtext {
+  margin-top: var(--space-4);
+  color: var(--color-ink-muted);
+  font-size: var(--fs-body-lg);
+}
+
+.closingCta .heroActions {
+  justify-content: center;
+}
+
+@media (min-width: 640px) {
+  .whatIDoGrid,
+  .projectGrid,
+  .interestGrid,
+  .currentlyList {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1000px) {
+  .whatIDoGrid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .projectGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .interestGrid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .currentlyList {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}

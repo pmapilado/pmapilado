@@ -1,0 +1,25 @@
+.tag {
+  display: inline-flex;
+  align-items: center;
+  font-size: var(--fs-caption);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  padding: var(--space-1) var(--space-3);
+  border-radius: var(--radius-pill);
+  white-space: nowrap;
+}
+
+.default {
+  background-color: var(--color-accent-tint);
+  color: var(--color-accent-hover);
+}
+
+.personal {
+  background-color: var(--color-personal-tint);
+  color: var(--color-personal-hover);
+}
+
+.personal-2 {
+  background-color: var(--color-personal-2-tint);
+  color: var(--color-personal-2);
+}
